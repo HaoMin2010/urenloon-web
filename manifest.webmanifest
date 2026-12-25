@@ -1,7 +1,7 @@
 {
   "name": "Uren & Loon online",
   "short_name": "Uren & Loon online",
-  "description": "Houd Uw werkuren bij en zie ongeveer wat U gaat verdienen. Onafhankelijke app, niet verbonden aan Albert Heijn of Ahold Delhaize.",
+  "description": "Houd uw werkuren bij en zie ongeveer wat u gaat verdienen. Onafhankelijke app, niet verbonden aan Albert Heijn of Ahold Delhaize.",
   "lang": "nl",
   "start_url": "./index.html",
   "scope": "./",
